@@ -65,6 +65,6 @@ To run the validation mode, simply supply the folder containing correctly orient
 
 ```
 python3 image-rotation.py validate --input_folder ./my_test_images
-``
+```
 
-The script will loop over all the images, test them dynamically in both their upright and artificial upside-down states. It will create a result file called validation.csv in your working directory, and finally print the summarized accuracy statistics to your console.
+The validation mode will loop over all validation images and check the model prediction for their upright and artificial upside-down state. It will create a result file called validation.csv in and prints the summarized accuracy statistics.
